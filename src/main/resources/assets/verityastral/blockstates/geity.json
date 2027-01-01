@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "verityastral:block/geity",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "verityastral:block/geity",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "verityastral:block/geity",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "verityastral:block/geity",
+      "y": 270
+    }
+  }
+}
