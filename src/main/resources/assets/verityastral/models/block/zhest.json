@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "verityastral:side_zhest",
+    "down": "verityastral:side_zhest",
+    "up": "verityastral:side_zhest",
+    "north": "verityastral:zhest",
+    "south": "verityastral:side_zhest",
+    "east": "verityastral:side_zhest",
+    "west": "verityastral:side_zhest"
+  }
+}
