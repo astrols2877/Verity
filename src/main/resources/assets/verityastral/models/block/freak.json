@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "verityastral:side_freak",
+    "down": "verityastral:side_freak",
+    "up": "verityastral:side_freak",
+    "north": "verityastral:freak",
+    "south": "verityastral:side_freak",
+    "east": "verityastral:side_freak",
+    "west": "verityastral:side_freak"
+  }
+}
