@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "verityastral:side_vopros",
+    "down": "verityastral:side_vopros",
+    "up": "verityastral:side_vopros",
+    "north": "verityastral:vopros",
+    "south": "verityastral:side_vopros",
+    "east": "verityastral:side_vopros",
+    "west": "verityastral:side_vopros"
+  }
+}
