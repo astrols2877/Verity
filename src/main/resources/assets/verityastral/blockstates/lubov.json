@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "verityastral:block/lubov",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "verityastral:block/lubov",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "verityastral:block/lubov",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "verityastral:block/lubov",
+      "y": 270
+    }
+  }
+}
