@@ -1,7 +1,7 @@
 package com.astrols.verityastral;
 
 import com.mojang.brigadier.CommandDispatcher;
-import com.mojang.brigadier.arguments.EntityArgument;
+import net.minecraft.commands.arguments.EntityArgument;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
@@ -9,10 +9,8 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 
-@EventBusSubscriber(modid = VerityAstral.MOD_ID, bus = EventBusSubscriber.Bus.GAME)
 public final class VerityCommands {
     private VerityCommands() {}
 
@@ -20,8 +18,7 @@ public final class VerityCommands {
     public static void registerCommands(RegisterCommandsEvent event) {
         CommandDispatcher<CommandSourceStack> dispatcher = event.getDispatcher();
 
-        var root = Commands.literal("verity")
-            .requires(source -> source.hasPermission(2));
+        var root = Commands.literal("verity");
 
         root.then(Commands.literal("set")
             .then(Commands.argument("player", EntityArgument.player())
