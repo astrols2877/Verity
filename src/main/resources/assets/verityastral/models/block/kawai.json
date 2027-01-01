@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "verityastral:side_kawai",
+    "down": "verityastral:side_kawai",
+    "up": "verityastral:side_kawai",
+    "north": "verityastral:kawai",
+    "south": "verityastral:side_kawai",
+    "east": "verityastral:side_kawai",
+    "west": "verityastral:side_kawai"
+  }
+}
