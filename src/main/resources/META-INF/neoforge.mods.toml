@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="verityastral"
+version="1.0.0"
+displayName="VerityAstral"
+authors="astrols2877"
+description='''Client-side held-block texture customization for Minecraft.'''
+
+[[dependencies.verityastral]]
+modId="neoforge"
+type="required"
+versionRange="[21.11.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.verityastral]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.11,1.22)"
+ordering="NONE"
+side="BOTH"
